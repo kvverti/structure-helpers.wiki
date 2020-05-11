@@ -7,3 +7,7 @@ Structure Helpers is a library that makes designing jigsaw structures easier and
 - Ensuring that structure pool elements are placed a certain number of times in each structure.
 - Allowing structure pool elements to have sub-elements.
 - New structure processors.
+
+Generated code documentation is available per version on the GitHub project pages website.
+
+- [2.0.0](https://kvverti.github.io/structure-helpers/2.0.0/javadoc/)
