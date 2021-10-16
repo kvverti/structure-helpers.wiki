@@ -1,5 +1,3 @@
-# Jigsaw Block
-
 ## Child Junction Type
 
 Structure Helpers adds an additional property to jigsaw blocks: whether the jigsaw junction defined by the block is a _normal_ or a _child_ junction.
