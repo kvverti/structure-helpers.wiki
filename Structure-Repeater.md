@@ -2,7 +2,7 @@ The Structure Repeater vertically repeats a given block state. This can be used 
 
 ![The Structure Repeater GUI. The display shows a termination of "surface" with repetitions of oak fences between 0 and 40.](https://raw.githubusercontent.com/kvverti/structure-helpers/gh-pages/wiki/repeater_gui.png)
 
-### Termination
+## Termination
 
 In order to prevent unbounded repetition, the Structure Repeater allows one to configure the minimum and maximum number of repetitions. Within this range, the Structure Repeater can use one of two conditions to stop repeating.
  - **Surface**: Repetition stops at the first solid opaque block. This is the default termination.
